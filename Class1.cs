@@ -1,0 +1,14 @@
+﻿using System;
+
+namespace JoaqSortManaged
+{
+    public class JoaqSort
+    {
+        public void Sort(int[] array)
+        {
+            if (array == null || array.Length <= 1)
+                return;
+            Array.Sort(array);
+        }
+    }
+}
