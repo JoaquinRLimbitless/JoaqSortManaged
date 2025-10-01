@@ -4,7 +4,7 @@ namespace JoaqSortManaged
 {
     public class JoaqSort
     {
-        public void Sort(int[] array)
+        public static void Sort(int[] array)
         {
             if (array == null || array.Length <= 1)
                 return;
